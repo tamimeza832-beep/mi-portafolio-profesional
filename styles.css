@@ -1,0 +1,70 @@
+/* Variables de paleta definida en Guía 1 */
+:root {
+  --color-primario: #0d6efd;
+  --color-secundario: #0dcaf0;
+  --color-fondo-claro: #f8f9fa;
+  --color-blanco: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #212529;
+  padding-top: 56px; /* Compensa el navbar fijo */
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* Sección Hero con degradado azul tecnológico y celeste */
+.hero-section {
+  min-height: 85vh;
+  background: linear-gradient(135deg, var(--color-primario) 0%, #084298 60%, var(--color-secundario) 100%);
+  padding: 4rem 0;
+}
+
+/* Línea separadora bajo los títulos */
+.separador {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+  border-radius: 2px;
+  margin-top: 0.75rem;
+}
+
+/* Imagen circular de perfil */
+.perfil-img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* Efecto hover en tarjetas de proyectos */
+.card-proyecto {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-proyecto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0.75rem 1.5rem rgba(13, 110, 253, 0.15) !important;
+}
+
+.card-proyecto img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Efecto zoom suave en galería */
+.galeria-item img {
+  height: 190px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.galeria-item:hover img {
+  transform: scale(1.06);
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio Profesional | Tamara Meza</title>
+
+  <!-- Tipografías Montserrat y Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- CONEXIÓN DIRECTA AL CSS (en la misma carpeta) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarPrincipal" data-bs-offset="70">
+
+  <!-- 1. BARRA DE NAVEGACIÓN SUPERIOR FIJA -->
+  <header>
+    <nav id="navbarPrincipal" class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="#inicio">
+          <i class="bi bi-code-slash me-2 fs-4 text-info"></i>
+          <span>Mi Portafolio Profesional</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuNavegacion">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. SECCIÓN INICIO (HERO) -->
+    <section id="inicio" class="hero-section d-flex align-items-center text-white text-center bg-primary" style="min-height: 85vh; padding-top: 80px;">
+      <div class="container">
+        <span class="badge bg-info text-dark mb-3 px-3 py-2 fw-semibold">Desarrollo Web Front-End</span>
+        <h1 class="display-4 fw-bold mb-3">Hola, soy Tamara Meza</h1>
+        <p class="lead mb-4 mx-auto" style="max-width: 700px;">
+          "Diseñando y desarrollando experiencias web eficientes"
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="#proyectos" class="btn btn-light btn-lg text-primary fw-semibold shadow-sm">
+            <i class="bi bi-folder2-open me-2"></i>Ver Proyectos
+          </a>
+          <a href="#contacto" class="btn btn-outline-light btn-lg fw-semibold">
+            <i class="bi bi-envelope me-2"></i>Contactarme
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECCIÓN SOBRE MÍ -->
+    <section id="sobre-mi" class="py-5 bg-white">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-primary">Sobre Mí</h2>
+          <div class="separador mx-auto"></div>
+        </div>
+        <div class="row align-items-center g-4">
+          <div class="col-md-5 text-center">
+            <img src="img/perfil.jpg"
+                 alt="Foto de perfil de Tamara Meza"
+                 class="img-fluid rounded-circle shadow border border-4 border-info perfil-img"
+                 style="width: 250px; height: 250px; object-fit: cover;">
+          </div>
+          <div class="col-md-7">
+            <h3 class="fw-bold mb-3">Técnico Superior en Desarrollo de Software</h3>
+            <p class="text-muted mb-3">
+              Soy estudiante y desarrolladora enfocada en crear interfaces web modernas, limpias y totalmente adaptables. Me apasiona transformar ideas en soluciones digitales intuitivas combinando buenas prácticas de maquetación y programación Front-End.
+            </p>
+            <p class="text-muted mb-4">
+              Este portafolio centraliza mis habilidades técnicas y proyectos prácticos desarrollados durante mi formación profesional.
+            </p>
+            <h5 class="fw-bold mb-3">Tecnologías que domino:</h5>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge bg-primary fs-6 py-2 px-3"><i class="bi bi-filetype-html me-1"></i> HTML5</span>
+              <span class="badge bg-primary fs-6 py-2 px-3"><i class="bi bi-filetype-css me-1"></i> CSS3</span>
+              <span class="badge bg-info text-dark fs-6 py-2 px-3"><i class="bi bi-bootstrap me-1"></i> Bootstrap 5</span>
+              <span class="badge bg-primary fs-6 py-2 px-3"><i class="bi bi-filetype-js me-1"></i> JavaScript</span>
+              <span class="badge bg-secondary fs-6 py-2 px-3"><i class="bi bi-git me-1"></i> Git & GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECCIÓN PROYECTOS -->
+    <section id="proyectos" class="py-5 bg-light">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-primary">Mis Proyectos</h2>
+          <p class="text-muted">Trabajos destacados de diseño y desarrollo web</p>
+          <div class="separador mx-auto"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 card-proyecto">
+              <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Diseño Web Responsivo" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-info text-dark align-self-start mb-2">HTML5 / CSS3</span>
+                <h5 class="card-title fw-bold">Diseño Web Responsivo</h5>
+                <p class="card-text text-muted flex-grow-1">
+                  Maquetación adaptable comparando interfaces móviles y de escritorio con enfoque en experiencia de usuario.
+                </p>
+                <a href="#contacto" class="btn btn-outline-primary mt-3 w-100">
+                  <i class="bi bi-eye me-1"></i>Solicitar Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 card-proyecto">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="API REST de Inventario" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-primary align-self-start mb-2">PHP / MySQL / API</span>
+                <h5 class="card-title fw-bold">API REST de Inventario</h5>
+                <p class="card-text text-muted flex-grow-1">
+                  Servicio backend estructurado para gestión de equipos y registros académicos mediante peticiones JSON.
+                </p>
+                <a href="#contacto" class="btn btn-outline-primary mt-3 w-100">
+                  <i class="bi bi-eye me-1"></i>Solicitar Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 card-proyecto">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Portafolio Profesional" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-info text-dark align-self-start mb-2">Bootstrap 5 / JS</span>
+                <h5 class="card-title fw-bold">Portafolio Profesional</h5>
+                <p class="card-text text-muted flex-grow-1">
+                  Sitio web personal interactivo con sistema de grillas Bootstrap, galería visual y validación dinámica en JavaScript.
+                </p>
+                <a href="#inicio" class="btn btn-outline-primary mt-3 w-100">
+                  <i class="bi bi-eye me-1"></i>Ver Sitio Actual
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN GALERÍA -->
+    <section id="galeria" class="py-5 bg-white">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-primary">Galería de Diseño</h2>
+          <p class="text-muted">Capturas de código, prototipos y entornos de desarrollo</p>
+          <div class="separador mx-auto"></div>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-md-3">
+            <div class="galeria-item rounded overflow-hidden shadow-sm">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500&q=80" class="img-fluid w-100" alt="Espacio de desarrollo web" style="height: 190px; object-fit: cover;">
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="galeria-item rounded overflow-hidden shadow-sm">
+              <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=500&q=80" class="img-fluid w-100" alt="Código Front-End" style="height: 190px; object-fit: cover;">
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="galeria-item rounded overflow-hidden shadow-sm">
+              <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=500&q=80" class="img-fluid w-100" alt="Prototipado UI/UX" style="height: 190px; object-fit: cover;">
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="galeria-item rounded overflow-hidden shadow-sm">
+              <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=500&q=80" class="img-fluid w-100" alt="Diseño adaptable" style="height: 190px; object-fit: cover;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECCIÓN CONTACTO -->
+    <section id="contacto" class="py-5 bg-light">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-primary">Contacto</h2>
+          <p class="text-muted">¿Tienes un proyecto o consulta? Escríbeme directamente</p>
+          <div class="separador mx-auto"></div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="card border-0 shadow-sm p-4">
+              <form id="formContacto" novalidate>
+                <div class="mb-3">
+                  <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre" placeholder="Ej. Juan Pérez" required>
+                  <div class="invalid-feedback">Por favor, ingresa tu nombre (mínimo 3 caracteres).</div>
+                </div>
+                <div class="mb-3">
+                  <label for="correo" class="form-label fw-semibold">Correo electrónico</label>
+                  <input type="email" class="form-control" id="correo" placeholder="nombre@ejemplo.com" required>
+                  <div class="invalid-feedback">Por favor, ingresa un correo electrónico válido.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" rows="4" placeholder="Cuéntame sobre tu proyecto o consulta..." required></textarea>
+                  <div class="invalid-feedback">Por favor, escribe un mensaje de al menos 10 caracteres.</div>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">
+                  <i class="bi bi-send me-2"></i>Enviar Mensaje
+                </button>
+              </form>
+              <div id="alertaFormulario" class="alert alert-success mt-3 d-none" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i>
+                <span id="textoAlerta">¡Mensaje enviado correctamente!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA (FOOTER) -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <p class="mb-2 fw-semibold">Mi Portafolio Profesional &copy; 2026 - Tamara Meza</p>
+      <p class="small text-secondary mb-3">Técnico Superior en Desarrollo de Software | Diseño Web Front-End</p>
+      <a href="#inicio" class="text-info text-decoration-none"><i class="bi bi-arrow-up-circle me-1"></i>Volver arriba</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- CONEXIÓN DIRECTA AL JS (en la misma carpeta) -->
+  <script src="script.js"></script>
+</body>
+</html>
